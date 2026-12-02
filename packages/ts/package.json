@@ -1,0 +1,52 @@
+{
+  "name": "sportsreflector-telemetry",
+  "version": "1.0.0",
+  "description": "Offline TypeScript SDK for the 162-metric Open AR Sports Telemetry taxonomy (32 sports + Posture) and Draft 2020-12 JSON Schema validator.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://sportsreflector.com/research/open-ar-sports-telemetry-spec",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benjaminpires/sportsreflector-telemetry.git",
+    "directory": "packages/ts"
+  },
+  "keywords": [
+    "sports",
+    "biomechanics",
+    "telemetry",
+    "computer-vision",
+    "pose-estimation",
+    "ar",
+    "json-schema",
+    "sportsreflector"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

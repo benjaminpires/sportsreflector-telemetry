@@ -1,0 +1,9 @@
+node_modules/
+packages/ts/dist/
+packages/py/dist/
+packages/py/build/
+*.egg-info/
+__pycache__/
+.venv/
+.DS_Store
+*.tgz

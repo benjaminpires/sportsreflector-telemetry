@@ -1,0 +1,28 @@
+name: Publish to npm
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  publish-npm:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+          package-manager-cache: false
+      - name: Install and build
+        working-directory: packages/ts
+        run: |
+          npm install
+          npm run build
+      - name: Publish to npm via OIDC Trusted Publishing
+        working-directory: packages/ts
+        run: npm publish --access public
