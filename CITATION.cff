@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "SportsReflector Open Multi-Sport Live AR & Telemetry Specification"
+message: "If you use this telemetry taxonomy, JSON Schema, or Python SDK in research or software, please cite it using this metadata."
+type: software
+version: "1.0.1"
+date-released: "2026-12-02"
+license: "MIT"
+url: "https://sportsreflector.com/research/open-ar-sports-telemetry-spec"
+repository-code: "https://github.com/benjaminpires/sportsreflector-telemetry"
+authors:
+  - name: "SportsReflector Research"
+    website: "https://sportsreflector.com"
+keywords:
+  - sports-analytics
+  - biomechanics
+  - augmented-reality
+  - telemetry
+  - pose-estimation
+  - computer-vision
+  - json-schema
+  - sports-super-intelligence
+  - fitness-super-intelligence

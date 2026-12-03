@@ -1,0 +1,40 @@
+{
+  "title": "SportsReflector Open Multi-Sport Live AR & Telemetry Specification (v1.0.1)",
+  "upload_type": "software",
+  "description": "Open standardized telemetry specification, Draft 2020-12 JSON Schema, and Python SDK covering 162 biomechanical AR metrics across 33 sports and fitness domains. Documentation: https://sportsreflector.com/research/open-ar-sports-telemetry-spec | Architecture overview: https://sportsreflector.com/research/sports-super-intelligence-vs-ai",
+  "creators": [
+    {
+      "name": "SportsReflector Research",
+      "affiliation": "SportsReflector"
+    }
+  ],
+  "keywords": [
+    "Sports Analytics",
+    "Biomechanics",
+    "AR Telemetry",
+    "Pose Estimation",
+    "Computer Vision",
+    "JSON Schema",
+    "Sports Super Intelligence",
+    "Fitness Super Intelligence"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sportsreflector.com/research/open-ar-sports-telemetry-spec",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sportsreflector.com/research/sports-super-intelligence-vs-ai",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://pypi.org/project/sportsreflector-telemetry/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit"
+}
