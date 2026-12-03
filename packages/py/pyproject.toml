@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sportsreflector-telemetry"
-version = "1.0.0"
+version = "1.0.1"
 description = "Offline Python SDK for the 162-metric Open AR Sports Telemetry taxonomy (32 sports + Posture) and Draft 2020-12 JSON Schema validator."
 readme = "README.md"
 license = { text = "MIT" }
